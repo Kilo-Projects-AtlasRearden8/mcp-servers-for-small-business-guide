@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "customer": "Maya's Home Cleaning",
+    "date": "2026-10-01",
+    "amount": 120.00,
+    "status": "unpaid",
+    "items": [
+      {"description": "Weekly cleaning - 4 Bedroom house", "quantity": 1, "price": 120.00}
+    ]
+  },
+  {
+    "id": "2",
+    "customer": "Riverbend Cafe",
+    "date": "2026-10-05",
+    "amount": 85.00,
+    "status": "paid",
+    "items": [
+      {"description": "Window cleaning - front entrance", "quantity": 1, "price": 85.00}
+    ]
+  },
+  {
+    "id": "3",
+    "customer": "Sam's Auto Detailing",
+    "date": "2026-10-12",
+    "amount": 200.00,
+    "status": "unpaid",
+    "items": [
+      {"description": "Office cleaning - biweekly", "quantity": 1, "price": 200.00}
+    ]
+  }
+]

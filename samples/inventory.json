@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Microfiber Cloths",
+    "sku": "CLOTH-01",
+    "quantity": 45,
+    "min_stock": 20,
+    "location": "Supply closet - shelf A"
+  },
+  {
+    "id": "2",
+    "name": "All-Purpose Cleaner",
+    "sku": "CLEAN-02",
+    "quantity": 3,
+    "min_stock": 10,
+    "location": "Supply closet - shelf B"
+  },
+  {
+    "id": "3",
+    "name": "Vacuum Bags",
+    "sku": "VAC-03",
+    "quantity": 12,
+    "min_stock": 5,
+    "location": "Equipment room - bin 4"
+  }
+]

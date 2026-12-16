@@ -1,0 +1,30 @@
+[
+  {
+    "id": "1",
+    "name": "Maya Patel",
+    "email": "maya@example.com",
+    "phone": "555-0101",
+    "notes": [
+      {
+        "date": "2026-09-20",
+        "text": "Prefers early morning appointments, has a golden retriever."
+      },
+      {
+        "date": "2026-10-03",
+        "text": "Referred by a neighbor; asked about weekly recurring visits."
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "name": "Jordan Lee",
+    "email": "jordan@example.com",
+    "phone": "555-0102",
+    "notes": [
+      {
+        "date": "2026-10-01",
+        "text": "Moving out cleaning next month; needs a quote."
+      }
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MCP Servers for Small Business — Asdale Dynamics, LLC</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; line-height: 1.6; color: #222; max-width: 860px; margin: 0 auto; padding: 24px; background: #fff; }
+  header { border-bottom: 2px solid #1f6fb2; padding-bottom: 16px; margin-bottom: 24px; }
+  h1 { font-size: 30px; margin: 0 0 8px 0; color: #134e6e; }
+  h2 { font-size: 22px; margin-top: 32px; color: #134e6e; }
+  h3 { font-size: 18px; margin-top: 24px; color: #2a6f97; }
+  p { margin: 12px 0; }
+  a { color: #1f6fb2; text-decoration: underline; }
+  a:hover { color: #134e6e; }
+  .card { border: 1px solid #d7e3ea; border-radius: 10px; padding: 18px; margin: 16px 0; background: #fbfdfe; }
+  .card h3 { margin-top: 0; color: #134e6e; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; background: #eef4f7; padding: 2px 6px; border-radius: 4px; font-size: 0.9em; }
+  pre { background: #eef4f7; padding: 14px; border-radius: 8px; overflow-x: auto; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid #c3d4da; padding: 8px; text-align: left; }
+  th { background: #e2ecf1; }
+  .cta { display: inline-block; background: #1f6fb2; color: #fff; padding: 10px 18px; border-radius: 6px; text-decoration: none; margin-top: 10px; }
+  .cta:hover { background: #134e6e; }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid #d7e3ea; font-size: 0.9em; color: #555; }
+  .badge { display: inline-block; background: #e2ecf1; color: #134e6e; padding: 2px 8px; border-radius: 4px; font-size: 0.85em; margin-left: 8px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>MCP Servers for Small Business <span class="badge">MIT License</span></h1>
+  <p style="margin:0; color:#555;">A beginner-friendly manual for connecting AI to your local invoices, inventory, and customer notes. Published by <strong>Asdale Dynamics, LLC</strong>.</p>
+</header>
+
+<p>Small-business owners already use AI to draft emails, write invoices, and plan orders — but too often that means copying rows out of spreadsheets, pasting them into a chat, and retyping the answer back. It is slow, it creates typos, and your assistant never actually sees your real data.</p>
+
+<p>MCP (Model Context Protocol) changes that. Think of it like a USB port for AI: one standard way for an assistant to read and update the files on your own computer, without cloud accounts or monthly fees. This site and the accompanying guides walk you through three file-based MCP servers you can run today, with nothing but Python.</p>
+
+<h2>What is inside</h2>
+<ul>
+  <li><strong>What is an MCP server?</strong> — plain-English introduction <a href="docs/01-what-is-mcp.md">read</a></li>
+  <li><strong>Servers overview</strong> — invoices, inventory, customer notes side by side <a href="docs/02-servers-overview.md">read</a></li>
+  <li><strong>Invoice server guide</strong> — list, add, and mark invoices paid <a href="docs/03-invoice-server.md">read</a></li>
+  <li><strong>Inventory server guide</strong> — track stock and get reorder alerts <a href="docs/04-inventory-server.md">read</a></li>
+  <li><strong>Customer notes server guide</strong> — contacts and searchable notes <a href="docs/05-customer-notes-server.md">read</a></li>
+  <li><strong>Setup checklist</strong> — printable, step-by-step <a href="docs/06-setup-checklist.md">read</a></li>
+</ul>
+
+<div class="card">
+  <h3>Quick start (copy-paste)</h3>
+  <pre>cd /path/to/mcp-servers-for-small-business-guide
+mkdir -p data
+cp samples/invoices.json data/invoices.json
+python3 servers/invoice_server.py data/invoices.json</pre>
+  <p>Start the invoice server, then point an MCP-capable assistant at:</p>
+  <pre>python3 /full/path/to/servers/invoice_server.py /full/path/to/data/invoices.json</pre>
+  <a href="docs/06-setup-checklist.md" class="cta">Open the full checklist</a>
+</div>
+
+<h2>How it works</h2>
+<p>Each server is a single Python script with no external dependencies. It reads from and writes to one JSON file in <code>data/</code> — your invoices, inventory, and customer notes stay on your computer, not in the cloud. An MCP-capable AI assistant connects to the server and asks for exactly what it needs:</p>
+
+<table>
+  <tr><th>Server</th><th>Manages</th><th>Example question you can ask</th></tr>
+  <tr><td><a href="docs/03-invoice-server.md">Invoice server</a></td><td>Invoices, amounts, payment status</td><td>"List my unpaid invoices and draft a reminder email for each customer."</td></tr>
+  <tr><td><a href="docs/04-inventory-server.md">Inventory server</a></td><td>Stock levels, SKUs, reorder alerts</td><td>"What supplies are running low this month?"</td></tr>
+  <tr><td><a href="docs/05-customer-notes-server.md">Customer notes server</a></td><td>Contacts and dated notes</td><td>"Which customers mentioned dogs?"</td></tr>
+</table>
+
+<h2>About Asdale Dynamics, LLC</h2>
+<p>Asdale Dynamics, LLC is an Indiana LLC founded by Dylan Asdale, a registered nurse turned AI author. Dylan writes <em>The Massive AI Manual</em> and runs the hub site <a href="https://dylanasdale.github.io" target="_blank" rel="noopener">dylanasdale.github.io</a>, explaining AI "like a friend would": plain English, step by step, never condescending. This manual is part of that work — beginner-friendly AI education, tested, local-first, and free of secrets or personal data.</p>
+<p>Copyright (c) 2026 Asdale Dynamics, LLC. Published under the MIT License.</p>
+
+<footer>
+  <p>Local-first &bull; No accounts &bull; No monthly fees &bull; No personal data collected</p>
+</footer>
+
+</body>
+</html>
