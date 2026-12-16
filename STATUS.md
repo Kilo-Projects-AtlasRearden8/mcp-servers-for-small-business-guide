@@ -46,11 +46,12 @@ printf '%s\n' '{"jsonrpc":"2.0","id":1,"method":"initialize"}' \
 ## Verification results
 
 - `python3 -m pytest` — **10 passed** (invoice: 4, inventory: 3, customer notes: 3), runs fully offline, no network access
-- End-to-end smoke test against `samples/invoices.json` — initialize, tools/list, and list_invoices all returned correct JSON-RPC responses
-- All local doc links verified to point to existing files: docs/01–06.md and static/index.html
-- No stubs, TODOs, or placeholder content found in code or docs
+- End-to-end smoke tests — invoice server (initialize, tools/list, list_invoices by status) and inventory server (low_stock correctly flags All-Purpose Cleaner at 3 on hand vs. min_stock 10) both return correct JSON-RPC responses against sample data
+- All local doc links verified to resolve to existing files in docs/ and static/
+- README improved with warmer beginner-friendly tone, problem statement, who-this-is-for, concrete assistant examples, manual terminal test, and data-safety guidance
+- No stubs, TODOs, or placeholder content found in code or docs (grep matches for "secrets" are prose only)
 - No `.github/workflows` files created
-- No secrets, API keys, or personal data in any file
+- No secrets, API keys, or personal data in any file (sample data uses example.com emails and 555 phone numbers)
 
 ## Known gaps
 
