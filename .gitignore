@@ -1,7 +1,11 @@
-__pycache__/
 *.pyc
-.pytest_cache/
 .coverage
-htmlcov/
-data/*.json
 .env
+.env.*
+.pytest_cache/
+.venv/
+__pycache__/
+data/*.json
+dist/*.tmp
+htmlcov/
+node_modules/
